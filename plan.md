@@ -463,7 +463,17 @@ Responsibilities:
 4. Preserve benchmark issue metadata when the official source publishes it.
 5. Keep benchmark bond yields separate from any zero coupon curve.
 
-Configured series identifiers:
+Configured official Valet series keys:
+
+- Two year: `BD.CDN.2YR.DQ.YLD`
+- Three year: `BD.CDN.3YR.DQ.YLD`
+- Five year: `BD.CDN.5YR.DQ.YLD`
+- Seven year: `BD.CDN.7YR.DQ.YLD`
+- Ten year: `BD.CDN.10YR.DQ.YLD`
+- Long term: `BD.CDN.LONG.DQ.YLD`
+- Long term real return bond: `BD.CDN.RRB.DQ.YLD`
+
+Displayed CANSIM identifiers on the official page:
 
 - Two year: `V39051`
 - Three year: `V39052`

@@ -1,0 +1,48 @@
+{
+  "terms": {
+    "BD.CDN.2YR.DQ.YLD": {
+      "label": "2 year"
+    },
+    "BD.CDN.5YR.DQ.YLD": {
+      "label": "5 year"
+    },
+    "BD.CDN.10YR.DQ.YLD": {
+      "label": "10 year"
+    },
+    "BD.CDN.LONG.DQ.YLD": {
+      "label": "long term"
+    }
+  },
+  "observations": [
+    {
+      "d": "2026-05-05",
+      "BD.CDN.2YR.DQ.YLD": {
+        "v": "2.71"
+      },
+      "BD.CDN.5YR.DQ.YLD": {
+        "v": "2.84"
+      },
+      "BD.CDN.10YR.DQ.YLD": {
+        "v": "3.11"
+      },
+      "BD.CDN.LONG.DQ.YLD": {
+        "v": "3.32"
+      }
+    },
+    {
+      "d": "2026-05-06",
+      "BD.CDN.2YR.DQ.YLD": {
+        "v": "2.73"
+      },
+      "BD.CDN.5YR.DQ.YLD": {
+        "v": "2.88"
+      },
+      "BD.CDN.10YR.DQ.YLD": {
+        "v": "3.15"
+      },
+      "BD.CDN.LONG.DQ.YLD": {
+        "v": "3.35"
+      }
+    }
+  ]
+}

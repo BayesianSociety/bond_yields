@@ -1,0 +1,14 @@
+node_modules/
+.next/
+out/
+dist/
+coverage/
+.env
+.env.local
+.env.*.local
+*.log
+*.tsbuildinfo
+data/*.sqlite
+data/*.sqlite-*
+data/raw-sources/**
+!.gitkeep
